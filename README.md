@@ -96,4 +96,4 @@ URL base: `http://localhost:8080/articulos`
 
 ## Grabación del proyecto
 
-Link del video en YouTube: [https://drive.google.com/file/d/1PiKsfOT28C6UT7cBfHhSxAzxuwWUiFya/view?usp=sharing](https://drive.google.com/)
+Link del video en Drive: [https://drive.google.com/file/d/1PiKsfOT28C6UT7cBfHhSxAzxuwWUiFya/view?usp=sharing]

@@ -1,0 +1,233 @@
+{
+  "info": {
+    "_postman_id": "347f4f9b-ef40-41fe-8b32-fbb8141b2399",
+    "name": "Articulos API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "30320226",
+    "_collection_link": "https://go.postman.co/collection/30320226-347f4f9b-ef40-41fe-8b32-fbb8141b2399?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "AgregarArticulo",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nombre\": \"Teclado\",\r\n  \"precio\": 15000\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/articulos",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "articulos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "AgregarArticulo2",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nombre\": \"Teclado\",\r\n  \"precio\": 15000\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/articulos",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "articulos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ConsultarTodos",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/articulos",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "articulos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ConsultarArticulo",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/articulos/2",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "articulos",
+            "2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ConsultarArticulo2",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/articulos/9999",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "articulos",
+            "9999"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ActualizarArticulo",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nombre\": \"Monitor\",\r\n  \"precio\": 120000\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/articulos/9998",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "articulos",
+            "9998"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ActualizarArticulo2",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"nombre\": \"Monitor\",\r\n  \"precio\": 120000\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/articulos/9998",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "articulos",
+            "9998"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "EliminarArticulo",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/articulos/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "articulos",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "EliminarArticulo Copy",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/articulos/9999",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "articulos",
+            "9999"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

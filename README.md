@@ -38,18 +38,10 @@ El proyecto sigue una arquitectura en capas:
 2. Creá la base de datos desde MySQL Workbench o desde la consola (`mysql -u root -p`):
 
    ```sql
-   CREATE DATABASE articulos_db CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+   CREATE DATABASE articulos_db;
    ```
 
-3. (Opcional) Creá un usuario propio para la aplicación:
-
-   ```sql
-   CREATE USER 'app_user'@'localhost' IDENTIFIED BY 'tu_password';
-   GRANT ALL PRIVILEGES ON articulos_db.* TO 'app_user'@'localhost';
-   FLUSH PRIVILEGES;
-   ```
-
-4. Configurá la conexión en `src/main/resources/application.properties`:
+3. Configurá la conexión en `src/main/resources/application.properties`:
 
    ```properties
    spring.datasource.url=jdbc:mysql://localhost:3306/articulos_db
@@ -79,12 +71,6 @@ mvn clean install
 mvn spring-boot:run
 ```
 
-O con el Maven Wrapper incluido en el proyecto (en Windows usar `mvnw.cmd`):
-
-```bash
-./mvnw spring-boot:run
-```
-
 La aplicación queda disponible en `http://localhost:8080`.
 
 ## Listado de endpoints disponibles
@@ -110,4 +96,4 @@ URL base: `http://localhost:8080/articulos`
 
 ## Grabación del proyecto
 
-Link del video en YouTube: [COMPLETAR_LINK_AQUI](https://www.youtube.com/)
+Link del video en YouTube: [EntregaFinal]([https://www.youtube.com/](https://drive.google.com/file/d/1PiKsfOT28C6UT7cBfHhSxAzxuwWUiFya/view?usp=sharing))
